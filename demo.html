@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="敦煌之美——网站演示视频，全程录屏导读首页、壁画展示、艺术鉴赏与留言联系四个页面。">
+  <title>网站演示 · 敦煌之美</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html" title="返回首页">
+        <img class="logo-mark" src="images/logo.png" alt="敦煌之美标志">
+        敦煌之美
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="gallery.html">壁画展示</a></li>
+        <li><a href="art.html">艺术鉴赏</a></li>
+        <li><a href="contact.html">留言联系</a></li>
+        <li><a href="demo.html">网站演示</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner" style="background-image:linear-gradient(120deg, rgba(42,20,12,0.78), rgba(146,54,31,0.62)), url('images/banner2.png');">
+      <div class="container">
+        <h1>网站演示</h1>
+        <p>一段 1 分 45 秒的演示，配旁白解说设计思路与页面流程，按首页 → 壁画展示 → 艺术鉴赏 → 留言联系的顺序走完一遍。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title fade-up">演示视频</h2>
+        <p class="section-subtitle fade-up">1280×720 · H.264 · 约 8.8 MB · 旁白解说 + 字幕 + 背景音乐</p>
+
+        <figure class="demo-player fade-up">
+          <video controls preload="metadata" playsinline poster="images/demo_poster.jpg">
+            <source src="videos/site_demo.mp4" type="video/mp4">
+            您的浏览器不支持视频播放，可下载 videos/site_demo.mp4 观看演示。
+          </video>
+          <figcaption>演示要点：旁白讲解设计思路与流程 · Banner 轮播 · 文化板块卡片 · 数字递增动画 · 悬浮卡片堆交互 · 留言表单前端校验</figcaption>
+        </figure>
+
+        <p class="demo-meta">
+          网络较慢时可先下载再本地播放：
+          <a href="videos/site_demo.mp4" download>下载演示视频</a>
+        </p>
+
+        <div class="demo-chapters fade-up">
+          <div class="panel">
+            <h3>分镜目录</h3>
+            <ol>
+              <li><strong>00:06 首页</strong> —— 整体配色与字体思路，吸顶导航、全屏轮播、敦煌简介、六大板块卡片、精选壁画带（float 布局）、数字递增。</li>
+              <li><strong>00:43 壁画展示</strong> —— 悬浮卡片堆的移入散开与点击升起、洞窟信息一览表、题材与成就清单。</li>
+              <li><strong>00:59 艺术鉴赏</strong> —— 飞天、反弹琵琶（reverse 反向布局）、九色鹿本生三段图文，以及页内音频与短视频控件。</li>
+              <li><strong>01:19 留言联系</strong> —— 完整表单结构，演示必填项报错与校验通过两种提示状态。</li>
+              <li><strong>01:36 片尾</strong> —— 四个页面的分工回顾。</li>
+            </ol>
+            <p class="mt-2">
+              <a class="btn btn-outline" href="contact.html">去留言页试试</a>
+              <a class="btn" href="index.html" style="margin-left:8px;">返回首页</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>关于本站</h3>
+          <p>「敦煌之美」为课程期末静态展示站点，内容以文化科普为目的。</p>
+        </div>
+        <div class="footer-col">
+          <h3>制作人员</h3>
+          <p>姓名：包浩然</p>
+          <p>学号：2438XXXXXX</p>
+          <p>班级：2026 计算机（专升本） 17 班</p>
+        </div>
+        <div class="footer-col">
+          <h3>联系方式</h3>
+          <p>邮箱：<a href="mailto:30686****7@qq.com">30686****7@qq.com</a></p>
+          <p>电话：<a href="tel:1301825****">1301825****</a></p>
+        </div>
+      </div>
+      <p class="footer-slogan">千年莫高窟，一梦飞天</p>
+      <p class="footer-copy">© 2026 敦煌之美文化展示网站</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

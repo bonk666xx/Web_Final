@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="敦煌之美——壁画与洞窟展示，介绍代表性洞窟、壁画门类与艺术成就。">
+  <title>壁画展示 · 敦煌之美</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html" title="返回首页">
+        <img class="logo-mark" src="images/logo.png" alt="敦煌之美标志">
+        敦煌之美
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="gallery.html">壁画展示</a></li>
+        <li><a href="art.html">艺术鉴赏</a></li>
+        <li><a href="contact.html">留言联系</a></li>
+        <li><a href="demo.html">网站演示</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>壁画与洞窟展示</h1>
+        <p>从北凉到元代，洞窟形制、壁画题材与彩塑风格不断演变。本节以卡片网格梳理代表性洞窟与壁画门类，并辅以表格与清单便于对照阅读。</p>
+      </div>
+    </section>
+
+    <!-- 卡片网格：洞窟 / 壁画门类 -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title fade-up">代表性洞窟与题材</h2>
+        <p class="section-subtitle fade-up">鼠标移入卡片堆可散开，点击一张升起查看；再次点击可取消选中</p>
+
+        <div class="card-stack" id="caveStack" tabindex="0" aria-label="洞窟题材图片堆：悬停散开，点击升起">
+          <article class="stack-card" style="--i: 0">
+            <img class="stack-card-img" src="images/image1.png" alt="第257窟九色鹿本生">
+          </article>
+          <article class="stack-card" style="--i: 1">
+            <img class="stack-card-img" src="images/image2.png" alt="第112窟反弹琵琶">
+          </article>
+          <article class="stack-card" style="--i: 2">
+            <img class="stack-card-img" src="images/image3.png" alt="第320窟飞天群像">
+          </article>
+          <article class="stack-card" style="--i: 3">
+            <img class="stack-card-img" src="images/image4.png" alt="第45窟彩塑组合">
+          </article>
+          <article class="stack-card" style="--i: 4">
+            <img class="stack-card-img" src="images/image5.png" alt="第61窟文殊堂">
+          </article>
+          <article class="stack-card" style="--i: 5">
+            <img class="stack-card-img" src="images/image6.png" alt="藻井与边饰纹样">
+          </article>
+          <article class="stack-card" style="--i: 6">
+            <img class="stack-card-img" src="images/image7.png" alt="第428窟壁画">
+          </article>
+          <article class="stack-card" style="--i: 7">
+            <img class="stack-card-img" src="images/image8.png" alt="飞天形象">
+          </article>
+        </div>
+        <p class="stack-hint fade-up">提示：移入展开 · 点击升起 · 再次点击或点空白处可还原</p>
+      </div>
+    </section>
+
+    <!-- 表格：洞窟信息整理 -->
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <h2 class="section-title fade-up">洞窟信息一览表</h2>
+        <p class="section-subtitle fade-up">名称 · 类别 · 年代 · 艺术特点</p>
+        <div class="fade-up" style="overflow-x:auto;">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>名称</th>
+                <th>类别</th>
+                <th>年代</th>
+                <th>艺术特点</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>第 257 窟</td>
+                <td>故事画洞窟</td>
+                <td>北魏</td>
+                <td>九色鹿本生横卷叙事，土红底色鲜明</td>
+              </tr>
+              <tr>
+                <td>第 112 窟</td>
+                <td>经变画洞窟</td>
+                <td>中唐</td>
+                <td>反弹琵琶乐舞，线描流畅、设色典雅</td>
+              </tr>
+              <tr>
+                <td>第 320 窟</td>
+                <td>飞天装饰</td>
+                <td>盛唐</td>
+                <td>飞天丰腴舒展，石青石绿对比和谐</td>
+              </tr>
+              <tr>
+                <td>第 45 窟</td>
+                <td>彩塑洞窟</td>
+                <td>盛唐</td>
+                <td>塑像组合完整，神情写实而庄严</td>
+              </tr>
+              <tr>
+                <td>第 61 窟</td>
+                <td>大型殿堂窟</td>
+                <td>五代</td>
+                <td>文殊变与山水巨制，构图宏阔</td>
+              </tr>
+              <tr>
+                <td>第 17 窟（藏经洞）</td>
+                <td>文献藏室</td>
+                <td>晚唐开凿 / 约 11 世纪封闭</td>
+                <td>保存写本、绢画等，学术价值极高</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 有序 / 无序列表 -->
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <h2 class="section-title fade-up">题材与成就清单</h2>
+        <p class="section-subtitle fade-up">有序列表呈现艺术成就，无序列表罗列常见题材</p>
+        <div class="list-panel fade-up">
+          <div class="panel">
+            <h3>敦煌艺术主要成就</h3>
+            <ol>
+              <li>形成延续千年的石窟营造与壁画绘制传统。</li>
+              <li>发展出经变、本生、故事画、供养人像等丰富题材体系。</li>
+              <li>彩塑与壁画相互配合，营造立体与平面结合的礼拜空间。</li>
+              <li>矿物颜料运用成熟，呈现土红、石青、石绿等独特色调。</li>
+              <li>藏经洞文献为中古史、语言学与艺术史研究提供珍贵材料。</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>常见壁画题材</h3>
+            <ul>
+              <li>佛传故事与本生故事（如九色鹿、舍身饲虎）</li>
+              <li>大型经变画（西方净土变、维摩诘经变等）</li>
+              <li>飞天、伎乐天与装饰图案</li>
+              <li>供养人画像与出行图</li>
+              <li>藻井、边饰中的莲花、卷草与几何纹</li>
+              <li>丝路生活片段与瑞像图</li>
+            </ul>
+          </div>
+        </div>
+        <p class="text-center mt-2">
+          <a class="btn" href="art.html">前往艺术鉴赏</a>
+          <a class="btn btn-outline" href="index.html" style="margin-left:10px;">返回首页</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>关于本站</h3>
+          <p>「敦煌之美」为课程期末静态展示站点，内容以文化科普为目的。</p>
+        </div>
+        <div class="footer-col">
+          <h3>制作人员</h3>
+          <!-- 占位：请替换为真实姓名 / 学号 / 班级 -->
+          <p>姓名：包浩然</p>
+          <p>学号：2438XXXXXX</p>
+          <p>班级：2026 计算机（专升本） 17 班</p>
+        </div>
+        <div class="footer-col">
+          <h3>联系方式</h3>
+          <!-- 占位联系方式 -->
+          <p>邮箱：<a href="mailto:30686****7@qq.com">30686****7@qq.com</a></p>
+          <p>电话：<a href="tel:1301825****">1301825****</a></p>
+        </div>
+      </div>
+      <p class="footer-slogan">千年莫高窟，一梦飞天</p>
+      <p class="footer-copy">© 2026 敦煌之美文化展示网站</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

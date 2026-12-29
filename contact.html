@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="敦煌之美——留言与联系，提交参观感受或课程反馈。">
+  <title>留言联系 · 敦煌之美</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html" title="返回首页">
+        <img class="logo-mark" src="images/logo.png" alt="敦煌之美标志">
+        敦煌之美
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="gallery.html">壁画展示</a></li>
+        <li><a href="art.html">艺术鉴赏</a></li>
+        <li><a href="contact.html">留言联系</a></li>
+        <li><a href="demo.html">网站演示</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner" style="background-image:linear-gradient(120deg, rgba(42,20,12,0.72), rgba(80,150,127,0.6)), url('images/banner4.png');">
+      <div class="container">
+        <h1>留言与联系</h1>
+        <p>欢迎留下您对敦煌文化的感受、疑问或对本站的改进建议。表单仅做前端校验演示，不会提交到真实服务器。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- 留言表单 -->
+        <div class="contact-form-wrap fade-up">
+          <div class="panel">
+            <h2 style="color:var(--color-main); margin-bottom:16px;">在线留言</h2>
+            <form id="contactForm" action="#" method="post" novalidate>
+              <!-- 文本框：姓名（必填） -->
+              <div class="form-group">
+                <label for="name">姓名<span class="required">*</span></label>
+                <input class="form-control" type="text" id="name" name="name" placeholder="请输入您的姓名" autocomplete="name">
+              </div>
+
+              <!-- 邮箱框（必填） -->
+              <div class="form-group">
+                <label for="email">邮箱<span class="required">*</span></label>
+                <input class="form-control" type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email">
+              </div>
+
+              <!-- 电话（选填） -->
+              <div class="form-group">
+                <label for="phone">联系电话</label>
+                <input class="form-control" type="tel" id="phone" name="phone" placeholder="选填，便于回访" autocomplete="tel">
+              </div>
+
+              <!-- 下拉选择 -->
+              <div class="form-group">
+                <label for="identity">您的身份</label>
+                <select class="form-control" id="identity" name="identity">
+                  <option value="student">在校学生</option>
+                  <option value="teacher">教师 / 研究者</option>
+                  <option value="visitor">文化爱好者</option>
+                  <option value="other">其他</option>
+                </select>
+              </div>
+
+              <!-- 单选：最感兴趣主题 -->
+              <div class="form-group">
+                <label>最感兴趣的主题<span class="required">*</span></label>
+                <div class="radio-group">
+                  <label><input type="radio" name="interest" value="mural"> 壁画艺术</label>
+                  <label><input type="radio" name="interest" value="apsara"> 飞天形象</label>
+                  <label><input type="radio" name="interest" value="sculpture"> 彩塑佛像</label>
+                  <label><input type="radio" name="interest" value="silkroad"> 丝路历史</label>
+                </div>
+              </div>
+
+              <!-- 多选：了解渠道 / 同意条款 -->
+              <div class="form-group">
+                <label>了解渠道与授权<span class="required">*</span></label>
+                <div class="checkbox-group">
+                  <label><input type="checkbox" name="agree" value="course"> 课程介绍</label>
+                  <label><input type="checkbox" name="agree" value="friend"> 同学推荐</label>
+                  <label><input type="checkbox" name="agree" value="self"> 自行浏览</label>
+                  <label><input type="checkbox" name="agree" value="show"> 同意展示留言（演示）</label>
+                </div>
+              </div>
+
+              <!-- 多行文本域 -->
+              <div class="form-group">
+                <label for="message">留言内容<span class="required">*</span></label>
+                <textarea class="form-control" id="message" name="message" placeholder="请写下您的感受或建议（至少 5 个字）"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn" type="submit">提交留言</button>
+                <button class="btn btn-outline" type="reset">重置</button>
+              </div>
+
+              <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- 联系信息（与页脚呼应） -->
+        <aside class="contact-info fade-up">
+          <div class="panel mb-2">
+            <h3>联系方式</h3>
+            <ul>
+              <li>邮箱：<a href="mailto:30686****7@qq.com">30686****7@qq.com</a></li>
+              <li>电话：<a href="tel:1301825****">1301825****</a></li>
+              <li>社交账号：30686****7@qq.com</li>
+              <li>办公地点：四川 · 成都</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>制作人员介绍</h3>
+            <!-- 占位：提交前请替换为真实信息 -->
+            <p>姓名：包浩然</p>
+            <p>学号：2438XXXXXX</p>
+            <p>班级：2026 计算机（专升本） 17 班</p>
+            <p>职责：页面结构、样式与交互脚本</p>
+            <p style="margin-top:12px;">标语：<em>千年莫高窟，一梦飞天</em></p>
+            <p class="mt-2">
+              <a class="btn btn-outline" href="index.html">返回首页</a>
+              <a class="btn" href="art.html" style="margin-left:8px;">继续鉴赏</a>
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>关于本站</h3>
+          <p>「敦煌之美」为课程期末静态展示站点，内容以文化科普为目的。</p>
+        </div>
+        <div class="footer-col">
+          <h3>制作人员</h3>
+          <!-- 占位：请替换为真实姓名 / 学号 / 班级 -->
+          <p>姓名：包浩然</p>
+          <p>学号：2438XXXXXX</p>
+          <p>班级：2026 计算机（专升本） 17 班</p>
+        </div>
+        <div class="footer-col">
+          <h3>联系方式</h3>
+          <!-- 占位联系方式 -->
+          <p>邮箱：<a href="mailto:30686****7@qq.com">30686****7@qq.com</a></p>
+          <p>电话：<a href="tel:1301825****">1301825****</a></p>
+        </div>
+      </div>
+      <p class="footer-slogan">千年莫高窟，一梦飞天</p>
+      <p class="footer-copy">© 2026 敦煌之美文化展示网站</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
